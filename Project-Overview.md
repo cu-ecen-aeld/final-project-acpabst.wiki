@@ -61,6 +61,6 @@ Andy Pabst
 anpa8810@colorado.edu
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+The project schedule can be found [here](https://github.com/cu-ecen-aeld/final-project-acpabst/wiki/Project-Schedule).
 
 
