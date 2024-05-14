@@ -1,5 +1,13 @@
 # Overview
-I will be building a 'Simon Says
+I will be building Memory Mania - a game designed to stretch the mind and ***. 
+
+I wanted my final project to be something fun, built with hardware I already had, and so here we are!
+
+The game rules are as follows
+- The game will present you with a character representing a button on the XBOX controller. You have 5 seconds to press that character.
+- The game will then up the stakes, giving you the button you just pressed, and a new button that you press next.
+- The game gives you another character, and now you must press each of the three buttons in series. 
+- The game continues until you either run out of time to remember your button press, or you fill up the circular buffer, in which case, you win!
 
 # Target Build System
 This project will use Yocto as the build system.
