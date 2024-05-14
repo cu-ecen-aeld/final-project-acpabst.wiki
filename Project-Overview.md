@@ -10,10 +10,12 @@ The game rules are as follows
 
 ## Goals & Motivation
 I used to have a memory game like this on my phone, and I loved playing it! Memory games are (maybe) good for your brain health and can give you those sweet sweet bragging rights among your friends. 
-This project allows for implementing many of the concepts gone over in class, using hardware I already have
+This project allows for implementing many of the concepts gone over in class, using hardware I already have on hand!
 
 ## Structure
 Memory Mania is implemented via a Raspberry Pi, which serves as the game host. The Raspberry Pi connects to the Xbox controller, and uses TCP to communicate with the 'game server' on an AWS instance, which records high scores and other game statistics, independent of the Raspberry Pi itself. In this way, there could be a leaderboard for all your friends to share their scores as well.
+
+**INSERT PICTURE HERE**
 
 # Target Build System
 This project will use Yocto as the build system.
