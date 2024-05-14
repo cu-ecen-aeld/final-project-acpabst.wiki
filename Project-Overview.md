@@ -15,7 +15,7 @@ This project allows for implementing many of the concepts gone over in class, us
 ## Structure
 Memory Mania is implemented via a Raspberry Pi, which serves as the game host. The Raspberry Pi connects to the Xbox controller, and uses TCP to communicate with the 'game server' on an AWS instance, which records high scores and other game statistics, independent of the Raspberry Pi itself. In this way, there could be a leaderboard for all your friends to share their scores as well.
 
-![](https://drive.google.com/file/d/1KOi0w-p7GIdf_XR3FoTuub-INwm4d7vZ/view?usp=drive_link)
+[[/images/Block Diagram.png]]
 
 # Target Build System
 This project will use Yocto as the build system.
