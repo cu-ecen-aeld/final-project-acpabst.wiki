@@ -52,9 +52,9 @@ The following are topics specific to this project which have not been implemente
 I will be using aesdchar driver and aesdsocket application from previous assignments. These can be found in [assignments-3-and-later-acpabst](https://github.com/cu-ecen-aeld/assignments-3-and-later-acpabst).
 
 # Source Code Organization
-The Yocto Repository will be hosted at [TBD]
+The Yocto Repository will be hosted at [memorymania-yocto](https://github.com/acpabst/memorymania-yocto)
 
-Application code for the game will be hosted in this repository.
+Application code for the game will be hosted at [memorymania](https://github.com/acpabst/memorymania)
 
 # Team Overview
 Just me!
