@@ -27,7 +27,7 @@ This project will use Yocto as the build system.
 
 # Open Source Projects Used
 
-[Xbox 360 Controller Driver](https://github.com/xboxdrv/xboxdrv)
+For the Xbox 360 Controller, I ended up using [xpad](https://github.com/paroj/xpad) as the driver. The joystick package was used for testing the controller, which is included in [linuxconsole](https://sourceforge.net/projects/linuxconsole/).
 
 [ncurses](https://en.wikipedia.org/wiki/Ncurses) for game UI
 
