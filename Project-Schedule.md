@@ -8,6 +8,7 @@
 | Sprint 2         |   ❌   | Andy  | [MemoryMania aesdchar integration](https://github.com/cu-ecen-aeld/final-project-acpabst/issues/5) |
 | Sprint 3         |   ❌   | Andy  | [MemoryMania game server implementation]() TBC|
 | Sprint 3         |   ❌   | Andy  | [MemoryMania game server integration]() TBC|
+| Sprint 3         |   ❌   | Andy  | [MemoryMania Clean Up & Minor Fixes() TBC|
 
 
 # Status Legend
