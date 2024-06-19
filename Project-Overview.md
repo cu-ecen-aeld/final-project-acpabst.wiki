@@ -65,4 +65,7 @@ anpa8810@colorado.edu
 # Schedule Page
 The project schedule can be found [here](https://github.com/cu-ecen-aeld/final-project-acpabst/wiki/Project-Schedule).
 
+# Restructuring & Scope
+A note, the scope has been updated to remove the game server addition to the game. I ran into some challenges early on in the project which took a lot of time to work through and therefore, I ran out of time to fully implement the original vision for this game. The schedule page has been updated to reflect this. 
+
 
