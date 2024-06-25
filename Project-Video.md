@@ -1,5 +1,5 @@
 # Video Outline
-See <TODO: insert link to video>
+Access the video via this Google Drive [link](https://drive.google.com/file/d/1xFEKEnwRNDrXxAYyYCSC-feGE96NLGO9/view?usp=sharing)
 
 The video demonstrates:
 
