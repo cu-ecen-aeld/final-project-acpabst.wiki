@@ -3,9 +3,12 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-- the setup of the Raspberry Pi and Xbox controller
+- the physical setup of the Raspberry Pi and Xbox controller
 - connecting to the Raspberry Pi using ssh over wifi
-- game play of MemoryMania using the Xbox controller
+- game play of MemoryMania including demonstration of
+  * ncurses game UI
+  * game accepting of xbox controller input and reacting appropriately
+  * timeout function
 
 # Challenges
 My most difficult challenge when implementing this project were:
