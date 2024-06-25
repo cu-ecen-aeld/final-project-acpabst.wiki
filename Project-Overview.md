@@ -64,8 +64,6 @@ anpa8810@colorado.edu
 # Schedule Page
 The project schedule can be found [here](https://github.com/cu-ecen-aeld/final-project-acpabst/wiki/Project-Schedule).
 
-# Scope Change
-Note that this project has been reduced in scope from its first conception. The addition of the game server and associated communication has been moved to the backlog as a future improvement due to time constraints. 
 
 
 
