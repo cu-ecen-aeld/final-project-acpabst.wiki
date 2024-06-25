@@ -15,7 +15,8 @@ This project allows for implementing many of the concepts gone over in class, us
 ## Structure
 Memory Mania is implemented via a Raspberry Pi, which serves as the game host. The Raspberry Pi connects to the Xbox controller, and uses TCP to communicate with the 'game server' on an AWS instance, which records high scores and other game statistics, independent of the Raspberry Pi itself. In this way, there could be a leaderboard for all your friends to share their scores as well.
 
-[[https://github.com/cu-ecen-aeld/final-project-acpabst/blob/main/images/Block%20Diagram.png|alt=memorymaniablockdiagram]]
+[[https://github.com/cu-ecen-aeld/final-project-acpabst/blob/main/images/5307%20Block%20Diagram%202.png|alt=memorymaniablockdiagram]]
+
 
 # Target Build System
 This project will use Yocto as the build system.
@@ -36,11 +37,9 @@ The following are topics which have been discussed in class that apply to this p
 - Building a custom Linux image using Yocto
 - Device driver development
 - multithreading 
-- socket communication
 - timers
 
 In addition, the following code from class is also used:
-- aesdsocket for communication from the Raspberry Pi to the 'game server'
 - aesdchar for game mechanics
 
 # New Content
@@ -49,7 +48,7 @@ The following are topics specific to this project which have not been implemente
 - Interfacing with an Xbox 360 driver
 
 # Shared Material
-I will be using aesdchar driver and aesdsocket application from previous assignments. These can be found in [assignments-3-and-later-acpabst](https://github.com/cu-ecen-aeld/assignments-3-and-later-acpabst).
+I will be using aesdchar driver application from previous assignments. This can be found in [assignments-3-and-later-acpabst](https://github.com/cu-ecen-aeld/assignments-3-and-later-acpabst).
 
 # Source Code Organization
 The Yocto Repository will be hosted at [memorymania-yocto](https://github.com/acpabst/memorymania-yocto)
@@ -64,6 +63,9 @@ anpa8810@colorado.edu
 
 # Schedule Page
 The project schedule can be found [here](https://github.com/cu-ecen-aeld/final-project-acpabst/wiki/Project-Schedule).
+
+# Scope Change
+Note that this project has been reduced in scope from its first conception. The addition of the game server and associated communication has been moved to the backlog as a future improvement due to time constraints. 
 
 
 
